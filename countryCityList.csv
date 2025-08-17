@@ -1,0 +1,192 @@
+Name,City,Correct Spelling
+Australia,ALDERLEY,ALDERLEY
+Australia,KALLANGUR,KALLANGUR
+Australia,SOUTH MELBOUR,SOUTH MELBOUR
+Austria,Innsbruck,Innsbruck
+Austria,VIENNA,VIENNA
+Austria,Wien,Wien
+Belgium,BRUSSELS,BRUSSELS
+Belgium,GENT,GENT
+Belgium,Louvain la Neuve,Louvain la Neuve
+Belgium,Namur,Namur
+Belgium,Waver,Waver
+Belgium,WOLUWE ST PIE,WOLUWE ST PIE
+Brazil,Sao Paulo,Sao Paulo
+Brazil,Sao Paulo SP,Sao Paulo SP
+Bulgaria,SOFIA,SOFIA
+Canada,Montreal,Montreal
+France,Pari,Paris
+Canada,Richmond,Richmond
+China,BEIJING,BEIJING
+China,Liaoning,Liaoning
+China,Shanghai,Shanghai
+China,Xi'an,Xi'an
+Croatia,ZAGREB,ZAGREB
+Croatia,ZAPRESIC,ZAPRESIC
+Czechia,Prague,Prague
+Czechia,Praha 18,Praha 18
+Denmark,COPENHAGEN,COPENHAGEN
+Denmark,Greve,Greve
+Denmark,Kobenhavn K,Kobenhavn K
+Denmark,Kolding,Kolding
+Denmark,Malov,Malov
+Denmark,Rodovre,Rodovre
+Finland,Turku,Turku
+France,Bondues,Bondues
+France,Laval - Pradel,Laval - Pradel
+France,Lyon,Lyon
+France,PARIS,PARIS
+France,RAMBOUILLET,RAMBOUILLET
+France,Rennes,Rennes
+France,SAINT CLOUD,SAINT CLOUD
+France,Saint -Genis - Pouilly,Saint -Genis - Pouilly
+France,Saint-Brice-Courcelles,Saint-Brice-Courcelles
+France,SANTENY,SANTENY
+France,Senlis,Senlis
+France,VILLAZ,VILLAZ
+Germany,Adelmannsfelden,Adelmannsfelden
+Germany,BAD AIBLING,BAD AIBLING
+Germany,Bayreuth,Bayreuth
+Germany,BERLIN,BERLIN
+Germany,FELDAFING,FELDAFING
+Germany,FRANKFURT,FRANKFURT
+Germany,Freising,Freising
+Germany,Friedrichroda,Friedrichroda
+Germany,HAMBURG,HAMBURG
+Germany,Heidelberg,Heidelberg
+Germany,MANNHEIM,MANNHEIM
+Germany,MEERBUSCH,MEERBUSCH
+Germany,Mindelheim,Mindelheim
+Germany,Munchen,Munchen
+Germany,München,München
+Germany,MUNICH,MUNICH
+Germany,Passau,Passau
+Germany,Solingen,Solingen
+Germany,STUTTGART,STUTTGART
+Germany,Sulzbach - Rosenberg,Sulzbach - Rosenberg
+Germany,WEILHEIM,WEILHEIM
+Germany,Wesel,Wesel
+Germany,Winsen Luhe,Winsen Luhe
+Gibraltar,Gibraltar,Gibraltar
+Greece,ATHENS,ATHENS
+Greece,Attiki,Attiki
+Greece,Peristeri - Attiki,Peristeri - Attiki
+Hong Kong,7 Chun Fai Road,Chun Fai
+Hong Kong,Aberdeen,Aberdeen
+Hong Kong,CENTRAL,CENTRAL
+Hong Kong,Deep Water Bay,Deep Water Bay
+Hong Kong,HONG KONG,HONG KONG
+Hong Kong,KOWLOON,KOWLOON
+Hong Kong,Kowloon Bay,Kowloon Bay
+Hong Kong,Ma On Shan,Ma On Shan
+Hong Kong,MID-LEVELS,MID-LEVELS
+Hong Kong,North point,North point
+Hong Kong,NT,NT
+Hungary,Budapest,Budapest
+Hungary,Kecskemet,Kecskemet
+Iceland,Reykjavik,Reykjavik
+India,Hebbal,Hebbal
+India,Mumbai Maharashtra,Mumbai Maharashtra
+Ireland,Cork,Cork
+Ireland,DUBLIN,DUBLIN
+Ireland,Dublin 2,Dublin 2
+Italy,CASALMAGGOIRE,CASALMAGGOIRE
+Italy,Meran,Meran
+Italy,MILANO,MILANO
+Italy,Recanati,Recanati
+Italy,Rema,Rema
+Italy,Roma,Roma
+Italy,ROME,ROME
+Italy,UDINE,UDINE
+Italy,Vicenza,Vicenza
+Japan,CHIYODA,CHIYODA
+Japan,Kyoto,Kyoto
+Japan,Osaka,Osaka
+Japan,P.O. Box 83  Tokyo,P.O. Box 83  Tokyo
+Japan,Sendagi,Sendagi
+Japan,TOKYO,TOKYO
+Jordan,ZERKA CENTRAL,ZERKA CENTRAL
+Latvia,Marupe,Marupe
+Latvia,RIGA,RIGA
+Latvia,Varmala,Varmala
+Luxembourg,ETTELBRUCK,ETTELBRUCK
+Luxembourg,Luxembourg,Luxembourg
+Malaysia,KUALA LUMPUR,KUALA LUMPUR
+Netherlands (Kingdom of the),AALSMEER,AALSMEER
+Netherlands (Kingdom of the),Abcoude,Abcoude
+Netherlands (Kingdom of the),BREDA,BREDA
+Netherlands (Kingdom of the),Maastricht,Maastricht
+Netherlands (Kingdom of the),Nijmegen,Nijmegen
+Netherlands (Kingdom of the),OEGSTGEEST,OEGSTGEEST
+New Zealand,Auckland,Auckland
+Portugal,Lisboa,Lisboa
+Portugal,Lisbon,Lisbon
+Portugal,Quesada Rojales,Quesada Rojales
+Saudi Arabia,Hofuf,Hofuf
+Sierra Leone,Novo mesto,Novo mesto
+Sierra Leone,Prevoje pri Sentvidu,Prevoje pri Sentvidu
+Singapore,SINGAPORE,SINGAPORE
+Slovakia,KOSICE,KOSICE
+Slovenia,Novo mesto,Novo mesto
+Slovenia,Prevoje pri Sentvidu,Prevoje pri Sentvidu
+Spain,BILBAO,BILBAO
+Spain,Bilbo,Bilbo
+Spain,Comunidad de Madrid,Comunidad de Madrid
+Spain,MADRID,MADRID
+Spain,Mostoles,Mostoles
+Spain,Murcia,Murcia
+Sweden,Alvsjo,Alvsjo
+Sweden,Gothenburg,Gothenburg
+Sweden,Lund,Lund
+Sweden,STOCKHOLM,STOCKHOLM
+Switzerland,Basel,Basel
+Switzerland,Crans,Crans
+Switzerland,Cugnasco,Cugnasco
+Switzerland,Ecublens,Ecublens
+Switzerland,GENEVA,GENEVA
+Switzerland,GETHOD,GETHOD
+Switzerland,Lausanne,Lausanne
+Switzerland,Schneisingen,Schneisingen
+Switzerland,VILLIAS,VILLIAS
+Switzerland,ZURICH,ZURICH
+Turkey,ISTANBUL,ISTANBUL
+Turkey,UMRANIYE,UMRANIYE
+Thailand,BANGKOK,BANGKOK
+Thailand,Bueng khum,Bueng khum
+Thailand,Buengkf um,Buengkf um
+Thailand,Taweewattana,Taweewattana
+Uganda,KAMPALA,KAMPALA
+United Arab Emirates,ABU DHABI,ABU DHABI
+United Arab Emirates,DUBAI,DUBAI
+United States of America,Colorado Springs,Colorado Springs
+United States of America,Milwaukee,Milwaukee
+United States of America,NEW YORK,NEW YORK
+United States of America,San Francisco CA,San Francisco CA
+Australia,NSW,"Alternative Cities: Sydney, Newcastle, Wollongong"
+Australia,QLD,"Alternative Cities: Brisbane, Gold Coast, Cairns"
+Australia,VIC,"Alternative Cities: Melbourne, Geelong, Ballarat"
+Australia,WA,"Alternative Cities: Seattle, Spokane, Tacoma"
+Canada,ON,"Alternative Cities: Toronto, Ottawa, Hamilton"
+Canada,QC,"Alternative Cities: Montreal, Quebec City, Laval"
+Ukraine,CA,"Alternative Cities: Los Angeles, San Francisco, San Diego"
+United States of America,AZ,"Alternative Cities: Phoenix, Tucson, Mesa"
+United States of America,CA,"Alternative Cities: Los Angeles, San Francisco, San Diego"
+United States of America,CT,"Alternative Cities: Hartford, New Haven, Stamford"
+United States of America,GA,"Alternative Cities: Atlanta, Augusta, Savannah"
+United States of America,IA,"Alternative Cities: Des Moines, Cedar Rapids, Davenport"
+United States of America,IL,"Alternative Cities: Chicago, Springfield, Naperville"
+United States of America,MA,"Alternative Cities: Boston, Worcester, Springfield"
+United States of America,MD,"Alternative Cities: Baltimore, Annapolis, Rockville"
+United States of America,MI,"Alternative Cities: Detroit, Grand Rapids, Ann Arbor"
+United States of America,NJ,"Alternative Cities: Newark, Jersey City, Paterson"
+United States of America,NME,"Alternative Cities: Albuquerque, Santa Fe, Las Cruces"
+United States of America,NY,New York
+United States of America,OH,"Alternative Cities: Columbus, Cleveland, Cincinnati"
+United States of America,SC,"Alternative Cities: Charleston, Columbia, Greenville"
+United States of America,TN,"Alternative Cities: Nashville, Memphis, Knoxville"
+United States of America,TX,"Alternative Cities: Houston, Dallas, Austin"
+United States of America,UT,"Alternative Cities: Salt Lake City, Provo, Ogden"
+United States of America,UT,"Alternative Cities: Salt Lake City, Provo, Ogden"
+United States of America,VA,"Alternative Cities: Virginia Beach, Richmond, Norfolk"
+United States of America,WA,"Alternative Cities: Seattle, Spokane, Tacoma"
+United States of America,WI,"Alternative Cities: Milwaukee, Madison, Green Bay"

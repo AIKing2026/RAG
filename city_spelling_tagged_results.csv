@@ -1,0 +1,51 @@
+Country,City,Correct Spelling,SourceTag,Rag_Valid,Raw_Valid
+Thailand,BANGKOK,BANGKOK,1,True,False
+Hong Kong,Deep Water Bay,Deep Water Bay,1,True,True
+United Arab Emirates,DUBAI,DUBAI,1,True,False
+Germany,Wesel,Wesel,1,True,True
+Germany,MUNICH,MUNICH,1,True,False
+Canada,Montreal,Montreal,1,True,False
+Belgium,Namur,Namur,1,True,True
+France,Pari,Paris,1,True,False
+Slovenia,Novo mesto,Novo mesto,1,True,False
+Sierra Leone,Prevoje pri Sentvidu,Prevoje pri Sentvidu,1,True,True
+Sweden,STOCKHOLM,STOCKHOLM,1,True,False
+Uganda,KAMPALA,KAMPALA,1,True,False
+China,BEIJING,BEIJING,1,True,True
+United States of America,NEW YORK,NEW YORK,1,True,False
+Malaysia,KUALA LUMPUR,KUALA LUMPUR,1,True,False
+United States of America,NY,New York,1,True,True
+Thailand,Taweewattana,Taweewattana,1,False,False
+Germany,WEILHEIM,WEILHEIM,1,True,False
+Australia,VIC,"Alternative Cities: Melbourne, Geelong, Ballarat",1,True,False
+France,SANTENY,SANTENY,1,True,True
+Denmark,Malov,Malov,1,True,True
+Czechia,Prague,Prague,1,True,True
+Germany,Winsen Luhe,Winsen Luhe,1,True,True
+Italy,UDINE,UDINE,1,True,True
+Greece,ATHENS,ATHENS,1,True,False
+Canada,Toronto,Toronto,2,True,False
+United States,Chicago,Chicago,2,True,False
+Mexico,Guadalajara,Guadalajara,2,True,True
+Brazil,Sao Paulo,Sao Paulo,2,True,False
+Argentina,Cordoba,Cordoba,2,True,True
+United Kingdom,Manchester,Manchester,2,True,False
+France,Lyon,Lyon,2,True,False
+Germany,Hamburg,Hamburg,2,True,False
+Italy,Naples,Naples,2,True,False
+Spain,Valencia,Valencia,2,True,False
+South Africa,Cape Town,Cape Town,2,True,True
+Nigeria,Abuja,Abuja,2,True,False
+Egypt,Alexandria,Alexandria,2,True,False
+Kenya,Mombasa,Mombasa,2,True,True
+Morocco,Marrakech,Marrakech,2,True,False
+India,Hyderabad,Hyderabad,2,True,False
+China,Chengdu,Chengdu,2,True,False
+Japan,Osaka,Osaka,2,True,True
+South Korea,Busan,Busan,2,True,True
+Thailand,Chiang Mai,Chiang Mai,2,True,False
+Australia,Melbourne,Melbourne,2,True,True
+New Zealand,Wellington,Wellington,2,True,False
+Fiji,Suva,Suva,2,True,True
+Papua New Guinea,Port Moresby,Port Moresby,2,True,True
+Indonesia,Surabaya,Surabaya,2,True,False
